@@ -1,34 +1,96 @@
 # Ministerium für digitale Herausforderungen
 
-> Offizielle Onlinepräsenz des Ministeriums für digitale Herausforderungen.
+> A collection of digital experiments, tools, and projects focused on programming, AI, internet culture, and data analysis.
 
-## Über uns
+Website: https://ministerium-für-digitale-herausforderungen.de
+Language: English
+Maintainer: Nicky Reinert
 
-Das Ministerium für digitale Herausforderungen ist die zuständige Behörde für alle Angelegenheiten, die irgendwie mit dem Internet, Computern, Algorithmen, Clouds, Pixeln oder ähnlich undurchsichtigen Phänomenen der Gegenwart zusammenhängen.
+## About This Website
 
-Wir sind zuständig für:
-- Digitale Herausforderungen aller Art
-- Elektronische Angelegenheiten
-- Internetbasierte Erledigungen
-- Algorithmische Komplexitäten
-- Cloudnative Bedürfnisse
-- Postanaloge Anforderungen
-- Hypervernetzte Koordinationslagen
-- Datengetriebene Neulandfälle
-- Browser-Befindlichkeiten jeder Couleur
+Ministerium für digitale Herausforderungen (MfdH) is a personal platform for digital experiments and projects. The interface intentionally follows a 1990s DOS file-manager aesthetic (blue background, monospace typography, double-border windows).
 
-## Zuständigkeiten
+## Projects
 
-Das Ministerium ist offiziell nicht zuständig für nichts, was nicht digital ist. Alles andere fällt in unseren Kompetenzbereich, sofern es irgendwie mit einem Bildschirm in Berührung gekommen ist.
+### Primes Web App (2023)
+URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2023-primes.html
+Interactive JavaScript visualization of prime numbers on spiral structures. Supports configurable scaling, coloring, and animation parameters.
+External URL: https://primes.nickyreinert.de
 
-## Institut
+### Nerd Encyclopedia (2024)
+URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2024-nerdenz.html
+Searchable encyclopedia about nerd culture, technology, and internet history.
 
-Dem Ministerium ist das Institut für digitale Herausforderungen angegliedert, welches grundlegende Forschung zu Fragen der digitalen Daseinsbewältigung betreibt.
+### Header Mirror (2025)
+URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2025-mirror.html
+Reflects HTTP request context for debugging proxy and CDN setups.
+External URL: https://9000.1-1-1.de/
 
-Weitere Informationen unter: https://institut-fdh.de
+### Verbotspartei (2025)
+URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2025-verbotspartei.html
+AI-assisted analysis of election programs from major German parties, including a comparative chatbot-based workflow.
+External dashboard: https://verbote.nickyreinert.de
 
-## Rechtlicher Hinweis
+### AI Honeypot - BOFH (2026)
+URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2026-bofh.html
+Honeypot for AI crawlers that records bot behavior and tests prompt-injection resilience.
+External URL: https://bofh.1-1-1.de/
 
-Bei diesem Projekt handelt es sich um Satire.
-Alle Bezeichnungen, Zuständigkeiten und Kompetenzen sind frei erfunden.
-Ähnlichkeiten mit echten Behörden sind rein zufällig und vermutlich unvermeidlich.
+### DB Orakel (2026)
+URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2026-dborakel.html
+German rail punctuality prediction experiment based on historical delay data, fuel prices, weather, and holiday signals.
+External URL: https://db-orakel.de
+
+### Manifest for Informal "Du" (2026)
+URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2026-duman.html
+Internet manifesto advocating informal address in digital spaces as a symbol of openness and equality.
+
+### Faces of Joy (2026)
+URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2026-faces.html
+Collection and utility page for ASCII/Unicode text faces.
+
+### OSINT Tools Directory (2026)
+URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2026-osint.html
+Searchable directory of open-source intelligence tools with categories and descriptions.
+
+### Text Transformer (2026)
+URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2026-text.html
+Browser-based client-side text transformation utility.
+
+## Tool Deep Links (Grounding)
+
+The homepage supports deep links via query string:
+https://ministerium-für-digitale-herausforderungen.de/?<slug>
+
+Supported tool slugs:
+
+- ?2025-mirror -> Header Mirror
+  URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2025-mirror.html
+  Summary: Request-context and header reflection for debugging browser, proxy, and CDN behavior.
+
+- ?2026-faces -> Faces of Joy
+  URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2026-faces.html
+  Summary: Searchable, copy-friendly collection of ASCII and Unicode faces.
+
+- ?2026-text -> Text Transformer
+  URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2026-text.html
+  Summary: Local text transformations including fullwidth, flip, strikethrough, small caps, checklists, and zalgo.
+
+- ?2026-osint -> OSINT Tools Directory
+  URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2026-osint.html
+  Summary: Curated OSINT tool index grouped by category with quick filtering.
+
+- ?2026-aya -> AYA (Are You Anonymous?)
+  URL: https://ministerium-für-digitale-herausforderungen.de/seiten/2026-aya.html
+  Summary: Browser privacy and fingerprinting exposure check.
+
+## Technical Details
+
+- Static website hosted on GitHub Pages
+- No server-side rendering, no framework
+- Vanilla JavaScript (ES modules)
+- License: not specified
+
+## Contact
+
+About the maintainer: https://nickyreinert.de

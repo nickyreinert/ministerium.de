@@ -1,13 +1,14 @@
 /* TEAM */
+
 Creator: Nicky Reinert
-Contact: nickyreinert+mfdh@gmail.com
+Site: https://nickyreinert.de
 Location: Germany
 
-/* THANKS */
-Institut für digitale Herausforderungen
-https://institut-fdh.de
-
 /* SITE */
-Last update: 2026/05/05
-Language: German
-Standards: HTML5, CSS3
+
+Last update: 2026/05/09
+Language: English
+Doctype: HTML5
+Standards: HTML5, CSS3, ES Modules
+Components: Vanilla JavaScript, GitHub Pages
+Discovery: sitemap.xml, llms.txt, deeplink query URLs

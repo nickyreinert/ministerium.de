@@ -1,135 +1,240 @@
+<!DOCTYPE html>
 <html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ministerium für digitale Herausforderungen</title>
+<meta name="description" content="Digital experiments, tools, and projects about programming, AI, internet culture, and data analysis in a retro DOS-style interface.">
+<meta name="author" content="Nicky Reinert">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ministerium-für-digitale-herausforderungen.de/">
 
-	<head>
-                <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-                <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-                <link rel="icon" type="image/png" sizes="96x96" href="favicon-96x96.png">
-                <link rel="apple-touch-icon" sizes="180x180" href="favicon-180x180.png">
-                <link rel="manifest" href="site.webmanifest">
-                <link rel="stylesheet" href="animate.min.css">
-                <link href="style.css" rel="stylesheet">
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ministerium-für-digitale-herausforderungen.de/">
+<meta property="og:title" content="Ministerium für digitale Herausforderungen">
+<meta property="og:description" content="Digital experiments, tools, and projects about programming, AI, internet culture, and data analysis.">
+<meta property="og:image" content="https://ministerium-für-digitale-herausforderungen.de/gfx/header.png">
+<meta property="og:locale" content="en_US">
 
-		<script src="jquery.min.js"></script>
-		<script src="morphist.min.js"></script>
-		<script src="script.js"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Ministerium für digitale Herausforderungen",
+  "url": "https://ministerium-für-digitale-herausforderungen.de/",
+  "inLanguage": "en",
+  "description": "Digital experiments, tools, and projects about programming, AI, internet culture, and data analysis.",
+  "publisher": {
+    "@type": "Person",
+    "name": "Nicky Reinert",
+    "url": "https://nickyreinert.de"
+  },
+  "hasPart": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Header Mirror",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2025-mirror.html",
+      "applicationCategory": "DeveloperApplication"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Faces of Joy",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2026-faces.html",
+      "applicationCategory": "UtilityApplication"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Text Transformer",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2026-text.html",
+      "applicationCategory": "UtilityApplication"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "OSINT Tools Directory",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2026-osint.html",
+      "applicationCategory": "EducationalApplication"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "AYA - Are You Anonymous?",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2026-aya.html",
+      "applicationCategory": "SecurityApplication"
+    }
+  ]
+}
+</script>
 
-		<meta charset="utf-8">
-		<title>Ministerium für digitale Herausforderungen</title>
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ministerium für digitale Herausforderungen">
+<meta name="twitter:description" content="Digital experiments, tools, and projects about programming, AI, internet culture, and data analysis.">
+<meta name="twitter:image" content="https://ministerium-für-digitale-herausforderungen.de/gfx/header.png">
 
-		<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-		<meta name="author" content="Nicky Reinert" />
-		<meta name="contact" content="nickyreinert+mfdh@gmail.com" />
-		<meta name="description" content="Das Ministerium für digitale Herausforderungen. Es ist sehr gut.">
-		<link rel="humans" href="humans.txt" type="text/plain">
-		<link rel="llms" href="llms.txt" type="text/plain">
+<!-- PWA / Discovery -->
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0000AF">
 
-		<!-- OG / Social / SERP -->
-		<meta property="og:title" content="Ministerium für digitale Herausforderungen">
-		<meta property="og:description" content="Institut für digitale Herausforderungen – Satire">
-		<meta property="og:type" content="website">
-		<meta property="og:url" content="https://ministerium-für-digitale-herausforderungen.de">
-		<meta property="og:image" content="https://ministerium-für-digitale-herausforderungen.de/og-image.png">
-		<meta property="og:image:width" content="1200">
-		<meta property="og:image:height" content="630">
-		<meta name="twitter:card" content="summary_large_image">
-		<meta name="twitter:image" content="https://ministerium-für-digitale-herausforderungen.de/og-image.png">
-
-		<!-- JSON-LD Structured Data -->
-		<script type="application/ld+json">
-		{
-			"@context": "https://schema.org",
-			"@type": "GovernmentOrganization",
-			"name": "Ministerium für digitale Herausforderungen",
-			"alternateName": "MfdH",
-			"url": "https://ministerium-für-digitale-herausforderungen.de",
-			"logo": "https://ministerium-für-digitale-herausforderungen.de/favicon-512x512.png",
-			"image": "https://ministerium-für-digitale-herausforderungen.de/og-image.png",
-			"description": "Das Ministerium für digitale Herausforderungen. Es ist sehr gut.",
-			"areaServed": "DE",
-			"knowsAbout": [
-				"Digitale Herausforderungen",
-				"Elektronische Angelegenheiten",
-				"Internetbasierte Erledigungen",
-				"Algorithmische Komplexitäten",
-				"Browser-Befindlichkeiten"
-			],
-			"sameAs": [
-				"https://institut-fdh.de"
-			]
-		}
-		</script>
-
-	</head>
-
+<link rel="icon" type="image/png" href="gfx/favicon.png">
+<link rel="stylesheet" href="style.css"> 
+</head>
 <body>
 
-	<div class="main">
-		<div class="container">
-			<div class="list">
-				<ul class="element" id="list1">
-				    <li>Institut</li>
-				    <li>Ministerium</li>
-				    <li>Bureau</li>
-				    <li>Amt</li>
-				    <li>Dienststelle</li>
-				    <li>Referat</li>
-				    <li>Arbeitskreis</li>
-				    <li>Kompetenzzentrum</li>
-				    <li>Cloud-Kanzlei</li>
-				    <li>Meta-Behoerde</li>
-				    <li>Stabsstelle</li>
-				</ul>
-		</div><div class="list">
-				<ul class="element" id="list2">
-				    <li>für</li>
-				</ul>
-		</div><div class="list">
-				<ul class="element" id="list3">
-				    <li>digitale</li>
-				    <li>elektronische</li>
-				    <li>internetbasierte</li>
-				    <li>onlineorientierte</li>
-				    <li>algorithmische</li>
-				    <li>cloudnative</li>
-				    <li>postanaloge</li>
-				    <li>hypervernetzte</li>
-				    <li>quantennahe</li>
-				    <li>kabelentbundene</li>
-				    <li>datengetriebene</li>
-				    <li>pixelgetriebene</li>
-				</ul>
-		</div><div class="list">
-				<ul class="element" id="list4">
-				    <li>Herausforderungen</li>
-				    <li>Angelegenheiten</li>
-				    <li>Erledigungen</li>
-				    <li>Komplexitäten</li>
-				    <li>Bedürfnisse</li>
-				    <li>Anforderungen</li>
-				    <li>Optimierungen</li>
-				    <li>Verfahren</li>
-				    <li>Entwicklungen</li>
-				    <li>Fortschritte</li>
-				    <li>Beihilfen</li>
-				    <li>Problemstellungen</li>
-				    <li>Eventualitaeten</li>
-				    <li>Koordinationslagen</li>
-				    <li>Neulandfaelle</li>
-				    <li>Browser-Befindlichkeiten</li>
-				    <li>Digitales Durcheinander</li>
-				    <li>Fehlerkulturen</li>
-				    <li>Ausnahmesituationen</li>
-				    <li>Unzustaendigkeiten</li>
-					<li>0x12F21FF12312</li>
-				</ul>
-			</div>
-		</div>
-		<div class="clear"></div>
-	</div>
-	<footer>
-		<small style="font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; text-align: center; color: rgb(247, 6, 75); padding-bottom: 2em;">
-			<p> Bei diesem Projekt handelt es sich um "Satire". Weitere Informationen finden Sie beim <a href="https://institut-fdh.de" target="_blank">Institut für digitale Herausforderungen</a>.</p>
-		</small>
-	</footer>
+<div class="menu-bar">
+  <div class="menu-item" id="menu-item-file">File</div>
+  <div class="menu-item menu-item-has-sub" id="menu-item-tools">
+    Tools
+    <div class="submenu" id="submenu-tools"></div>
+  </div>
+  <div class="menu-item menu-item-has-sub" id="menu-item-lang">
+    Lan
+    <div class="submenu" id="submenu-lang">
+      <div class="submenu-item" data-lang="de">DE</div>
+      <div class="submenu-item" data-lang="en">EN</div>
+    </div>
+  </div>
+  <div class="menu-item" id="menu-item-help">Help</div>
+</div>
+
+<div class="container">
+  <div class="window" id="window1">
+    <div class="window-content"> 
+      <div class="lane">
+        <div class="lane-header">
+          <div class="name-header">Name</div>
+        </div>
+        <div class="file-list-1">
+          <div class="file-list-name"></div>
+          <div class="file-list-extension"></div>
+        </div>
+      </div>
+      <div class="lane">
+        <div class="lane-header">
+          <div class="name-header">Name</div>
+        </div>
+        <div class="file-list-2">
+          <div class="file-list-name"></div>
+          <div class="file-list-extension"></div>
+        </div>
+      </div>
+      <div class="lane">
+        <div class="lane-header">
+          <div class="name-header">Name</div>
+        </div>
+        <div class="file-list-3">
+          <div class="file-list-name"></div>
+          <div class="file-list-extension"></div>
+        </div>
+      </div>
+    </div> 
+    <div class="file-details">
+      <div class="detail-column">Name</div>
+      <div class="detail-column">Date</div>
+      <div class="detail-column">Time</div>
+      <div class="detail-column">Size</div>
+    </div>
+  </div>
+
+  <div class="window" id="window2">
+    <div class="window-content"> 
+      <div class="lane">
+        <div class="lane-header">
+          <div class="name-header">Name</div>
+        </div>
+        <div class="file-list-1">
+          <div class="file-list-name"></div>
+          <div class="file-list-extension"></div>
+        </div>
+      </div>
+      <div class="lane">
+        <div class="lane-header">
+          <div class="name-header">Name</div>
+        </div>
+        <div class="file-list-2">
+          <div class="file-list-name"></div>
+          <div class="file-list-extension"></div>
+        </div>
+      </div>
+      <div class="lane">
+        <div class="lane-header">
+          <div class="name-header">Name</div>
+        </div>
+        <div class="file-list-3">
+          <div class="file-list-name"></div>
+          <div class="file-list-extension"></div>
+        </div>
+      </div>
+    </div> 
+    <div class="file-details">
+      <div class="detail-column">Name</div>
+      <div class="detail-column">Date</div>
+      <div class="detail-column">Time</div>
+      <div class="detail-column">Size</div>
+    </div>
+  </div>
+
+</div>
+<div class="input-area">
+  C:\> <input type="text">
+</div>
+
+<div class="button-bar-container">
+  <div class="button-bar">
+    <div class="button"><span>1</span> Help</div>
+    <div class="button"><span>2</span> Menu</div>
+    <div class="button"><span>3</span> View</div>
+    <div class="button"><span>4</span> Edit</div>
+    <div class="button"><span>5</span> Copy</div>
+    <div class="button"><span>6</span> RenMov</div>
+    <div class="button"><span>7</span> Mkdir</div>
+    <div class="button"><span>8</span> Delete</div>
+    <div class="button"><span>9</span> PullDn</div>
+    <div class="button"><span>10</span> Quit</div>
+  </div>
+</div>
+
+<div id="welcome-modal" class="modal">
+  <div class="modal-content">
+    <div class="modal-header" id="welcome-modal-title">Ministry for Digital Challenges</div>
+    <div class="modal-body">
+      <p id="welcome-intro">Welcome to the Ministry for Digital Challenges</p>
+      <p id="welcome-achievements-label">Completed Challenges:</p>
+
+      <p><span class="achievement" id="S3CR3T.TXT">[ ]</span> S3CR3T.TXT</p>
+      <p><span class="achievement" id="TAR-BOMB">[ ]</span> TAR-BOMB</p>
+      <p><span class="achievement" id="DOOM.EXE">[ ]</span> DOOM</p>
+      <p><span class="achievement" id="SNAKE">[ ]</span> SNAKE</p>
+      <p><span class="achievement" id="BSOD">[ ]</span> BSOD</p>
+      <p><span class="achievement" id="IMG-TROJANER">[ ]</span> IMAGE TROJANER</p>
+
+      <p>
+        <span id="welcome-contact-prefix">For questions, please contact the ministry lead at</span>
+        <a style="color: white;" target="_blank" href="https://nickyreinert.de">nickyreinert.de</a>
+      </p>
+      <p id="welcome-disclaimer" style="margin-top: 15px; border-top: 1px dashed #50FFFF; padding-top: 10px; font-size: 0.9em;"></p>
+    </div>
+    <div class="modal-footer">
+      <div class="button" id="welcome-btn-1">Cancel</div>
+      <div class="button" id="welcome-btn-2">No</div>
+      <div class="button" id="welcome-btn-3">Back</div>
+    </div>
+  </div>
+</div>
+
+<div id="game-modal" class="modal">
+  <div class="modal-content game-modal-content">
+    <div class="modal-header">
+      Snake.exe
+    </div>
+    <div class="modal-body">
+      <canvas id="snake-game" width="300" height="300"></canvas>
+    </div>
+    <div class="modal-footer">
+      <div class="button">Close</div>
+    </div>
+  </div>
+</div>
+
+    <script type="module" src="script.js"></script>
 </body>
 </html>

@@ -1,0 +1,72 @@
+{
+  "articles": [
+    {
+      "slug": "DUMAN",
+      "name": "Manifest for Informal 'Du'",
+      "description": "Internet manifesto advocating informal address in digital spaces as a symbol of openness and equality.",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2026-duman.html"
+    },
+    {
+      "slug": "VERBOTSPARTEI",
+      "name": "Verbotspartei",
+      "description": "AI-assisted analysis of election programs from major German parties.",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2025-verbotspartei.html"
+    },
+    {
+      "slug": "NERDENZ",
+      "name": "Nerd Encyclopedia",
+      "description": "Searchable encyclopedia about nerd culture, technology, and internet history.",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2024-nerdenz.html"
+    },
+    {
+      "slug": "BOFH",
+      "name": "AI Honeypot - BOFH",
+      "description": "Honeypot for AI crawlers that records bot behavior and tests prompt-injection resilience.",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2026-bofh.html"
+    },
+    {
+      "slug": "DBORAKEL",
+      "name": "DB Orakel",
+      "description": "German rail punctuality prediction experiment based on historical delay data, weather, and holiday signals.",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2026-dborakel.html"
+    }
+  ],
+  "tools": [
+    {
+      "slug": "PRIMES",
+      "name": "Primes Web App",
+      "description": "Interactive JavaScript visualization of prime numbers on spiral structures.",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2023-primes.html"
+    },
+    {
+      "slug": "MIRROR",
+      "name": "Header Mirror",
+      "description": "Reflects HTTP request context for debugging proxy and CDN setups.",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2025-mirror.html"
+    },
+    {
+      "slug": "FACES",
+      "name": "Faces of Joy",
+      "description": "Collection and utility page for ASCII/Unicode text faces.",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2026-faces.html"
+    },
+    {
+      "slug": "TEXT",
+      "name": "Text Transformer",
+      "description": "Browser-based client-side text transformation utility.",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2026-text.html"
+    },
+    {
+      "slug": "OSINT",
+      "name": "OSINT Tools Directory",
+      "description": "Searchable directory of open-source intelligence tools with categories and descriptions.",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2026-osint.html"
+    },
+    {
+      "slug": "AYA",
+      "name": "AYA - Are You Anonymous?",
+      "description": "Browser privacy and fingerprinting exposure check.",
+      "url": "https://ministerium-für-digitale-herausforderungen.de/seiten/2026-aya.html"
+    }
+  ]
+}

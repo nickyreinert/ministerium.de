@@ -261,7 +261,7 @@ const UI_TRANSLATIONS = {
     welcomeIntro: 'Willkommen beim Ministerium fuer Digitale Herausforderungen',
     welcomeAchievementsLabel: 'Abgeschlossene Herausforderungen:',
     welcomeContactPrefix: 'Bei Fragen kontaktieren Sie bitte den Ministeriumsleiter auf',
-    welcomeDisclaimer: 'Bei diesem Projekt handelt es sich um Satire. Weitere Informationen finden Sie beim originalen <a href="https://institut-fdh.de" target="_blank" style="color: white; text-decoration: underline;">Institut fuer digitale Herausforderungen</a>.',
+    welcomeDisclaimer: 'Bei diesem Projekt handelt es sich um Satire. Weitere Informationen finden Sie nicht beim originalen <a href="https://institut-fdh.de" target="_blank" style="color: white; text-decoration: underline;">Institut fuer digitale Herausforderungen</a>.',
     welcomeButtons: ['Abbrechen', 'Nein', 'Zurueck']
   }
 };

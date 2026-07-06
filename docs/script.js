@@ -83,7 +83,7 @@ function generateRandomContent() {
   return content;
 }
 
-let currentUiLanguage = 'en';
+let currentUiLanguage = 'de';
 
 function getCurrentUiLanguage() {
   if (currentUiLanguage === 'de' || currentUiLanguage === 'en') {
@@ -291,7 +291,7 @@ function getInitialLanguage() {
     // Ignore storage access errors and use default language.
   }
 
-  return 'en';
+  return 'de';
 }
 
 function updateLanguageMenuState(lang) {
@@ -300,8 +300,8 @@ function updateLanguageMenuState(lang) {
   });
 }
 
-function applyUiLanguage(lang) {
-  const nextLang = lang === 'de' ? 'de' : 'en';
+function applyUiLanguage(lang, persist) {
+  const nextLang = lang === 'en' ? 'en' : 'de';
   const t = UI_TRANSLATIONS[nextLang];
   currentUiLanguage = nextLang;
 
@@ -350,10 +350,12 @@ function applyUiLanguage(lang) {
 
   updateLanguageMenuState(nextLang);
 
-  try {
-    localStorage.setItem('ifdh_lang', nextLang);
-  } catch (_error) {
-    // Ignore storage access errors.
+  if (persist) {
+    try {
+      localStorage.setItem('ifdh_lang', nextLang);
+    } catch (_error) {
+      // Ignore storage access errors.
+    }
   }
 }
 
@@ -1595,7 +1597,7 @@ window.onload = function() {
     item.addEventListener('click', (e) => {
       e.stopPropagation();
       const lang = item.dataset.lang;
-      applyUiLanguage(lang);
+      applyUiLanguage(lang, true);
       langMenuItem.classList.remove('open');
     });
   });
